@@ -8,7 +8,7 @@ To setup a Hypercat server to publish metadata from your PIOTRe system. Retrieve
 
 To install required dependencies, [npm](https://www.npmjs.com/) required:
 
-    cd server
+    cd hc2-server/server
     npm install
 
 To start the server (port 8040), [grunt](http://gruntjs.com/) required:

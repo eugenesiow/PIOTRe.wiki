@@ -17,4 +17,4 @@ To start the server (port 8040), [grunt](http://gruntjs.com/) required:
 
 Now test if you can access the root Hypercat document:
 
-    curl http://127.0.0.1:8040/cat
+    curl http://127.0.0.1:8080/cat

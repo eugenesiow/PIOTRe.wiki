@@ -18,3 +18,7 @@ To start the server (port 8040), [grunt](http://gruntjs.com/) required:
 Now test if you can access the root Hypercat document:
 
     curl http://127.0.0.1:8080/cat
+
+You can customise this catalogue by editing `./server/lib/examples/data.json`.
+
+S2SML Mappings used in PIOTRe can also be automatically converted to catalogue JSON files through the use of SPARQL query templates which match the ontology the mapping uses. You can also write your own SPARQL query to convert a mapping to a catalogue.
